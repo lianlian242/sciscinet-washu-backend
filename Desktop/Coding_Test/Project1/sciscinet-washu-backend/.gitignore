@@ -1,0 +1,17 @@
+# raw data (do not upload)
+data/raw/
+
+# browser / download leftovers
+*.crdownload
+
+# large original files
+*.tsv
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# python
+__pycache__/
+*.pyc
